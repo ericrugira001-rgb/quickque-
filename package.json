@@ -1,0 +1,21 @@
+{
+  "name": "javacode",
+  "version": "1.0.0",
+  "description": "learning purspose",
+  "keywords": [],
+  "homepage": "https://github.com/ericrugira001-rgb/quickque-#readme",
+  "bugs": {
+    "url": "https://github.com/ericrugira001-rgb/quickque-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ericrugira001-rgb/quickque-.git"
+  },
+  "license": "ISC",
+  "author": "rugira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

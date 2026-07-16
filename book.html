@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QuickQueue - Booking</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/book.css">
 </head>
 
 <body>
@@ -22,60 +22,39 @@
     </header>
 
     <!-- Form Container -->
-    <div class="form-container">
+    <form id="bookingForm">
 
-        <h2>Book Your Queue</h2>
+    <label for="fullName">Full Name</label>
+    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
 
-        <form>
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
 
-            <!-- Full Name -->
-            <label>Full Name</label>
-            <input type="text" placeholder="Enter your full name">
+    <label for="service">Select Service</label>
+    <select id="service" name="service">
+        <option>Clinic Consultation</option>
+        <option>Document Processing</option>
+        <option>Customer Support</option>
+    </select>
 
-            <!-- Phone -->
-            <label>Phone Number</label>
-            <input type="number" placeholder="Enter your phone number">
+    <label>Priority Level</label>
+    <div class="radio-group">
+        <label><input type="radio" name="priority" value="normal" checked> Normal</label>
+        <label><input type="radio" name="priority" value="urgent"> Urgent</label>
+    </div>
 
-            <!-- Service -->
-            <label>Select Service</label>
+    <label for="date">Preferred Date</label>
+    <input type="date" id="date" name="date" required>
 
-            <select>
-                <option>Clinic Consultation</option>
-                <option>Document Processing</option>
-                <option>Customer Support</option>
-            </select>
+    <label for="message">Additional Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write additional details..."></textarea>
 
-            <!-- Priority -->
-            <label>Priority Level</label>
+    <div class="buttons">
+        <button type="submit" class="submit-btn">Submit Booking</button>
+        <a href="index.html" class="back-btn">Back Home</a>
+    </div>
 
-            <div class="radio-group">
-                <input type="radio" name="priority"> Normal
-                <input type="radio" name="priority"> Urgent
-            </div>
-
-            <!-- Date -->
-            <label>Preferred Date</label>
-            <input type="date">
-
-            <!-- Message -->
-            <label>Additional Message</label>
-
-            <textarea rows="5" placeholder="Write additional details..."></textarea>
-
-            <!-- Buttons -->
-            <div class="buttons">
-
-                <button type="submit" class="submit-btn">
-                    Submit Booking
-                </button>
-
-                <a href="index.html" class="back-btn">
-                    Back Home
-                </a>
-
-            </div>
-
-        </form>
+</form>
 
     </div>
 

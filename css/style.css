@@ -1,0 +1,274 @@
+/* ================= GENERAL ================= */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#F8FAFC;
+
+}
+
+
+/* ================= HEADER ================= */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:#1E293B;
+
+    color:white;
+
+}
+
+
+/* Logo */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo-box{
+
+    width:60px;
+
+    height:60px;
+
+    background:#2563EB;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:10px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+.logo-text{
+
+    margin-left:15px;
+
+}
+
+.logo-text p{
+
+    color:#CBD5E1;
+
+    font-size:14px;
+
+}
+
+
+/* Navigation */
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:25px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#38BDF8;
+
+}
+
+
+.admin-btn{
+
+    background:#10B981;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px 8%;
+
+}
+
+
+.hero-content{
+
+    width:50%;
+
+}
+
+
+.welcome{
+
+    color:#2563EB;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+
+.hero h1{
+
+    font-size:55px;
+
+    color:#1E293B;
+
+    margin-bottom:20px;
+
+}
+
+
+.description{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+
+/* Buttons */
+
+.hero-buttons button{
+
+    padding:15px 28px;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+#bookBtn{
+
+    background:#2563EB;
+
+    color:white;
+
+}
+
+
+.learn-btn{
+
+    margin-left:15px;
+
+    background:white;
+
+    border:2px solid #2563EB !important;
+
+    color:#2563EB;
+
+}
+
+
+.hero-buttons button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+/* Hero Info */
+
+.hero-info{
+
+    margin-top:35px;
+
+    color:#475569;
+
+}
+
+.hero-info p{
+
+    margin-top:10px;
+
+}
+
+
+/* Hero Card */
+
+.image-card{
+
+    width:330px;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0px 10px 30px rgba(0,0,0,.12);
+
+    text-align:center;
+
+}
+
+.image-card h2{
+
+    color:#2563EB;
+
+}
+
+.image-card h3{
+
+    font-size:40px;
+
+    color:#10B981;
+
+    margin-top:30px;
+
+}
