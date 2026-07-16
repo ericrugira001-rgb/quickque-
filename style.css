@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickQueue | Smart Queue Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-box">
+                QQ
+            </div>
+
+            <div class="logo-text">
+
+                <h2>QuickQueue</h2>
+
+                <p>Smart Queue Management</p>
+
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="book.html">Book</a>
+
+            <a href="#">Services</a>
+
+            <a href="#">Contact</a>
+
+            <a href="login.html" class="admin-btn">
+                Admin
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">
+                Welcome to QuickQueue
+            </p>
+
+            <h1>
+                Skip Long Waiting Lines.
+            </h1>
+
+            <p class="description">
+
+                Book your appointment online, receive your queue number instantly,
+                and arrive when it's your turn.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="book.html">
+
+                    <button id="bookBtn">
+                        Book Now
+                    </button>
+
+                </a>
+
+                <button class="learn-btn">
+                    Learn More
+                </button>
+
+            </div>
+
+            <div class="hero-info">
+
+                <p>
+                    📅 <span id="date"></span>
+                </p>
+
+                <p>
+                    🕒 <span id="clock"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="image-card">
+
+                <h2>QuickQueue</h2>
+
+                <p>Your Queue.</p>
+
+                <p>Your Time.</p>
+
+                <h3>Q-125</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
