@@ -75,6 +75,7 @@ form label:first-of-type{
 
 input[type="text"],
 input[type="tel"],
+input[type="email"],
 input[type="date"],
 select,
 textarea{
@@ -90,6 +91,7 @@ textarea{
 
 input[type="text"]:focus,
 input[type="tel"]:focus,
+input[type="email"]:focus,
 input[type="date"]:focus,
 select:focus,
 textarea:focus{

@@ -1,0 +1,147 @@
+/* ================= SERVICES HERO ================= */
+
+.services-hero{
+    text-align:center;
+    padding:70px 8% 40px;
+}
+
+.services-hero .welcome{
+    color:#2563EB;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.services-hero h1{
+    font-size:42px;
+    color:#1E293B;
+    margin-bottom:18px;
+}
+
+.services-hero .description{
+    max-width:600px;
+    margin:0 auto;
+    color:#64748B;
+    line-height:1.8;
+}
+
+
+/* ================= SERVICES GRID ================= */
+
+.services-grid{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:20px 8% 80px;
+}
+
+.service-card{
+    background:white;
+    width:320px;
+    padding:40px 30px;
+    border-radius:15px;
+    box-shadow:0px 10px 30px rgba(0,0,0,.08);
+    text-align:center;
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0px 15px 35px rgba(0,0,0,.14);
+}
+
+.service-icon{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    color:#1E293B;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#64748B;
+    line-height:1.7;
+    margin-bottom:25px;
+    min-height:95px;
+}
+
+.service-btn{
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:6px;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.service-btn:hover{
+    transform:translateY(-3px);
+}
+
+
+/* ================= HOW IT WORKS ================= */
+
+.how-it-works{
+    background:#1E293B;
+    color:white;
+    text-align:center;
+    padding:70px 8%;
+}
+
+.how-it-works h2{
+    margin-bottom:50px;
+    font-size:32px;
+}
+
+.steps{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.step{
+    max-width:250px;
+}
+
+.step-number{
+    width:50px;
+    height:50px;
+    background:#2563EB;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:20px;
+    margin:0 auto 20px;
+}
+
+.step h4{
+    margin-bottom:10px;
+}
+
+.step p{
+    color:#CBD5E1;
+    line-height:1.6;
+    font-size:14px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:600px){
+
+    .services-hero h1{
+        font-size:30px;
+    }
+
+    .service-card{
+        width:100%;
+    }
+
+}

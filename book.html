@@ -22,41 +22,64 @@
     </header>
 
     <!-- Form Container -->
-    <form id="bookingForm">
+    <div class="form-container">
 
-    <label for="fullName">Full Name</label>
-    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        <h2>Book Your Queue</h2>
 
-    <label for="phone">Phone Number</label>
-    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+        <form id="bookingForm">
 
-    <label for="service">Select Service</label>
-    <select id="service" name="service">
-        <option>Clinic Consultation</option>
-        <option>Document Processing</option>
-        <option>Customer Support</option>
-    </select>
+            <!-- Full Name -->
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
 
-    <label>Priority Level</label>
-    <div class="radio-group">
-        <label><input type="radio" name="priority" value="normal" checked> Normal</label>
-        <label><input type="radio" name="priority" value="urgent"> Urgent</label>
+            <!-- Phone -->
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+            <!-- Service -->
+            <label for="service">Select Service</label>
+
+            <select id="service" name="service">
+                <option>Clinic Consultation</option>
+                <option>Document Processing</option>
+                <option>Customer Support</option>
+            </select>
+
+            <!-- Priority -->
+            <label>Priority Level</label>
+
+            <div class="radio-group">
+                <label><input type="radio" name="priority" value="normal" checked> Normal</label>
+                <label><input type="radio" name="priority" value="urgent"> Urgent</label>
+            </div>
+
+            <!-- Date -->
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <!-- Message -->
+            <label for="message">Additional Message</label>
+
+            <textarea id="message" name="message" rows="5" placeholder="Write additional details..."></textarea>
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button type="submit" class="submit-btn">
+                    Submit Booking
+                </button>
+
+                <a href="index.html" class="back-btn">
+                    Back Home
+                </a>
+
+            </div>
+
+        </form>
+
     </div>
 
-    <label for="date">Preferred Date</label>
-    <input type="date" id="date" name="date" required>
-
-    <label for="message">Additional Message</label>
-    <textarea id="message" name="message" rows="5" placeholder="Write additional details..."></textarea>
-
-    <div class="buttons">
-        <button type="submit" class="submit-btn">Submit Booking</button>
-        <a href="index.html" class="back-btn">Back Home</a>
-    </div>
-
-</form>
-
-    </div>
+<script src="js/app.js"></script>
 
 </body>
 </html>

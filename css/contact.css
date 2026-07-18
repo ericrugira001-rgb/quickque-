@@ -1,0 +1,149 @@
+/* ================= CONTACT SECTION ================= */
+
+.contact-section{
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+
+/* ================= CONTACT INFO ================= */
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-info .welcome{
+    color:#2563EB;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.contact-info h1{
+    font-size:42px;
+    color:#1E293B;
+    margin-bottom:20px;
+}
+
+.contact-info .description{
+    color:#64748B;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.info-item{
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+    margin-bottom:28px;
+}
+
+.info-icon{
+    font-size:24px;
+    background:white;
+    width:50px;
+    height:50px;
+    min-width:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+    box-shadow:0px 6px 18px rgba(0,0,0,.08);
+}
+
+.info-item h4{
+    color:#1E293B;
+    margin-bottom:5px;
+}
+
+.info-item p{
+    color:#64748B;
+    font-size:15px;
+}
+
+
+/* ================= CONTACT FORM ================= */
+
+.contact-form-container{
+    flex:1;
+    min-width:320px;
+    background:white;
+    padding:45px;
+    border-radius:15px;
+    box-shadow:0px 10px 30px rgba(0,0,0,.08);
+    height:fit-content;
+}
+
+.contact-form-container h2{
+    color:#1E293B;
+    margin-bottom:25px;
+}
+
+.contact-form-container label{
+    display:block;
+    color:#1E293B;
+    font-weight:bold;
+    margin-bottom:8px;
+    margin-top:18px;
+}
+
+.contact-form-container label:first-of-type{
+    margin-top:0;
+}
+
+.contact-form-container input,
+.contact-form-container textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #CBD5E1;
+    border-radius:6px;
+    font-size:15px;
+    color:#1E293B;
+    outline:none;
+    transition:.3s;
+}
+
+.contact-form-container input:focus,
+.contact-form-container textarea:focus{
+    border-color:#2563EB;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+.contact-form-container textarea{
+    resize:vertical;
+}
+
+.contact-form-container .submit-btn{
+    width:100%;
+    margin-top:30px;
+    padding:15px 28px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form-container .submit-btn:hover{
+    transform:translateY(-3px);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:600px){
+
+    .contact-info h1{
+        font-size:32px;
+    }
+
+    .contact-form-container{
+        padding:30px 20px;
+    }
+
+}

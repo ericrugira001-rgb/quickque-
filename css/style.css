@@ -107,6 +107,14 @@ nav a:hover{
 
 }
 
+nav a.active{
+
+    color:#38BDF8;
+
+    font-weight:bold;
+
+}
+
 
 .admin-btn{
 
@@ -115,6 +123,14 @@ nav a:hover{
     padding:10px 18px;
 
     border-radius:6px;
+
+}
+
+.admin-btn:hover{
+
+    color:white !important;
+
+    opacity:.9;
 
 }
 
@@ -270,5 +286,44 @@ nav a:hover{
     color:#10B981;
 
     margin-top:30px;
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        width:100%;
+        margin-bottom:50px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        display:flex;
+    }
+
+}
+
+@media (max-width:600px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:0 10px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
 
 }
