@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QuickQueue - Services</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/services.css' %}">
 </head>
 <body>
 
@@ -32,15 +33,15 @@
 
         <nav>
 
-            <a href="index.html">Home</a>
+            <a href="{% url 'home' %}">Home</a>
 
-            <a href="book.html">Book</a>
+            <a href="{% url 'book' %}">Book</a>
 
-            <a href="services.html" class="active">Services</a>
+            <a href="{% url 'services' %}" class="active">Services</a>
 
-            <a href="contact.html">Contact</a>
+            <a href="{% url 'contact' %}">Contact</a>
 
-            <a href="login.html" class="admin-btn">
+            <a href="{% url 'admin:index' %}" class="admin-btn">
                 Admin
             </a>
 
@@ -69,56 +70,23 @@
 
     <section class="services-grid">
 
+        {% for service in services %}
+
         <div class="service-card">
 
-            <div class="service-icon">🏥</div>
+            <div class="service-icon">{{ service.icon }}</div>
 
-            <h3>Clinic Consultation</h3>
+            <h3>{{ service.service_name }}</h3>
 
-            <p>
-                Reserve your spot for a doctor's consultation and skip the
-                crowded waiting room. Get notified when it's almost your turn.
-            </p>
+            <p>{{ service.description }}</p>
 
-            <a href="book.html">
+            <a href="{% url 'book' %}">
                 <button class="service-btn">Book This Service</button>
             </a>
 
         </div>
 
-        <div class="service-card">
-
-            <div class="service-icon">📄</div>
-
-            <h3>Document Processing</h3>
-
-            <p>
-                Book a slot for document submissions, verifications, or
-                processing requests at government or corporate offices.
-            </p>
-
-            <a href="book.html">
-                <button class="service-btn">Book This Service</button>
-            </a>
-
-        </div>
-
-        <div class="service-card">
-
-            <div class="service-icon">🎧</div>
-
-            <h3>Customer Support</h3>
-
-            <p>
-                Schedule a time slot with our support agents for account,
-                billing, or technical assistance without waiting in line.
-            </p>
-
-            <a href="book.html">
-                <button class="service-btn">Book This Service</button>
-            </a>
-
-        </div>
+        {% endfor %}
 
     </section>
 
@@ -154,7 +122,7 @@
     </section>
 
 
-<script src="js/app.js"></script>
+<script src="{% static 'js/app.js' %}"></script>
 
 </body>
 </html>
