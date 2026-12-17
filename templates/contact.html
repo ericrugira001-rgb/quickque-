@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QuickQueue - Contact</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
 </head>
 <body>
 
@@ -32,15 +33,15 @@
 
         <nav>
 
-            <a href="index.html">Home</a>
+            <a href="{% url 'home' %}">Home</a>
 
-            <a href="book.html">Book</a>
+            <a href="{% url 'book' %}">Book</a>
 
-            <a href="services.html">Services</a>
+            <a href="{% url 'services' %}">Services</a>
 
-            <a href="contact.html" class="active">Contact</a>
+            <a href="{% url 'contact' %}" class="active">Contact</a>
 
-            <a href="login.html" class="admin-btn">
+            <a href="{% url 'admin:index' %}" class="admin-btn">
                 Admin
             </a>
 
@@ -94,19 +95,29 @@
 
             <h2>Send a Message</h2>
 
-            <form id="contactForm">
+            {% for message in messages %}
+                <p class="success-message">{{ message }}</p>
+            {% endfor %}
 
-                <label for="contactName">Full Name</label>
-                <input type="text" id="contactName" name="contactName" placeholder="Enter your full name" required>
+            <form id="contactForm" method="post">
 
-                <label for="contactEmail">Email Address</label>
-                <input type="email" id="contactEmail" name="contactEmail" placeholder="Enter your email" required>
+                {% csrf_token %}
 
-                <label for="contactSubject">Subject</label>
-                <input type="text" id="contactSubject" name="contactSubject" placeholder="What is this about?">
+                <label for="{{ form.full_name.id_for_label }}">Full Name</label>
+                {{ form.full_name }}
+                {{ form.full_name.errors }}
 
-                <label for="contactMessage">Message</label>
-                <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Write your message..." required></textarea>
+                <label for="{{ form.email.id_for_label }}">Email Address</label>
+                {{ form.email }}
+                {{ form.email.errors }}
+
+                <label for="{{ form.subject.id_for_label }}">Subject</label>
+                {{ form.subject }}
+                {{ form.subject.errors }}
+
+                <label for="{{ form.message.id_for_label }}">Message</label>
+                {{ form.message }}
+                {{ form.message.errors }}
 
                 <button type="submit" class="submit-btn">Send Message</button>
 
@@ -117,7 +128,7 @@
     </section>
 
 
-<script src="js/app.js"></script>
+<script src="{% static 'js/app.js' %}"></script>
 
 </body>
 </html>

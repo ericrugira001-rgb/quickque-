@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickQueue - Your Ticket</title>
+
+    <link rel="stylesheet" href="{% static 'css/book.css' %}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h1>QuickQueue</h1>
+
+    </header>
+
+    <!-- Ticket -->
+    <div class="form-container ticket">
+
+        <h2>Booking Confirmed!</h2>
+
+        <p>Your queue number is</p>
+
+        <p class="queue-number">{{ booking.queue_number }}</p>
+
+        <p>Service: {{ booking.service.service_name }}</p>
+        <p>Date: {{ booking.preferred_date }}</p>
+        <p>Priority: {{ booking.get_priority_level_display }}</p>
+        <p>Status: {{ booking.get_status_display }}</p>
+
+        <div class="buttons">
+
+            <a href="{% url 'home' %}" class="back-btn">
+                Back Home
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
